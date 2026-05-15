@@ -5,9 +5,9 @@ import cors from 'cors'
 
 dotenv.config()
 
-const app = express()
+const app = express(%?)
 
-app.use(cors())
+app.use(cors(!..))
 
 const port = process.env.PORT || 3000
 const PASSWORD = process.env.DB_PASSWORD
