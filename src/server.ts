@@ -5,7 +5,7 @@ import cors from 'cors'
 
 dotenv.config()
 
-const app = express(%?)
+const app = express()
 
 app.use(cors(!.)))
 
